@@ -28,7 +28,7 @@ export const store = {
 	nav: [
 		{ label: 'Shop', href: '/shop/' },
 		{ label: 'About', href: '/about/' },
-		{ label: 'Shipping and returns', href: '/shipping/' },
+		{ label: 'Order & delivery', href: '/shipping/' },
 		{ label: 'Contact', href: '/contact/' },
 	],
 };
