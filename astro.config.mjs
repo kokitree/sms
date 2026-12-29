@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 const base = process.env.BASE_PATH || '/';
 
 export default defineConfig({
-	site: process.env.SITE_URL || 'https://fengyiqicoder.github.io',
+	site: process.env.SITE_URL || 'https://sweetmemorystore.com',
 	base,
 	trailingSlash: 'ignore',
 	// The CSS is small, so it goes inline: no render-blocking request.

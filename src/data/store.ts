@@ -3,14 +3,14 @@
 // as you would answer a customer by email: real numbers, real countries, real days.
 
 export const store = {
-	name: 'Quire Bindery',
+	name: 'Phnom Penh, Cambodia · Est. 2012',
 	// Short name for the header wordmark.
-	short: 'Quire',
-	tagline: 'Hand-sewn notebooks and the desk things that go with them.',
+	short: 'Sweet Memory Store',
+	tagline: 'Sweetening lives in Cambodia since 2012',
 	description:
-		'Quire Bindery is a two-person bindery that sews notebooks by hand and makes a short list of desk goods. Every product ships from our workshop.',
-	email: 'hello@quire.example',
-	location: 'Providence, Rhode Island, USA',
+		'Based in Phnom Penh, Cambodia, **Sweet Memory Store** was established in 2012 with a passion for bringing customers great-quality products at fair prices. We focus on the often-overlooked middle ground between premium-priced and low-quality offerings, carefully selecting products that strike the right balance between quality, value, and affordability.',
+	email: 'info@sweetmemorystore.com',
+	location: 'Phnom Penh, Cambodia',
 	// Shown on the contact page. Leave empty to hide.
 	hours: 'We answer email Monday to Friday, usually within one working day.',
 	currency: 'USD',
