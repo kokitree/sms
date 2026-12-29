@@ -18,11 +18,11 @@ const counts = store.categories.map((c) => ({ ...c, n: all.filter((p) => p.data.
 			<h1>Notebooks sewn by hand, sold one at a time.</h1>
 			<p class="sub">{store.description}</p>
 			<div class="ctas">
-				<a class="btn" href={url('/shop/')}>See all {all.length} products</a>
+				<a class="btn" href={url('/shop/')}>See all {all.length} product</a>
 				<a class="btn btn--ghost" href={url('/about/')}>How we make them</a>
 			</div>
 		</div>
-		<a class="hero-item" href={url(`/products/${hero.id}/`)}>
+		<a class="hero-item" href={url(`/product/${hero.id}/`)}>
 			<img src={url(hero.data.image)} alt={hero.data.imageAlt ?? ''} width="1000" height="1000" fetchpriority="high" />
 			<span class="pricetag">
 				<span class="pt-title">{hero.data.title}</span>

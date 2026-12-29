@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 // One Markdown file in src/content/products/ is one product. The file name is the URL slug
 // (and the client_reference_id Stripe receives), so keep it lowercase with dashes.
 const products = defineCollection({
-	loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
+	loader: glob({ pattern: '**/*.md', base: './src/content/product' }),
 	schema: z.object({
 		title: z.string(),
 		// Price in the currency's main unit, e.g. 34 or 12.5. Shown on the page and in JSON-LD.

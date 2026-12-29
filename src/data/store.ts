@@ -10,7 +10,7 @@ export const store = {
 	description:
 		'Based in Phnom Penh, Cambodia, **Sweet Memory Store** was established in 2012 with a passion for bringing customers great-quality products at fair prices. We focus on the often-overlooked middle ground between premium-priced and low-quality offerings, carefully selecting products that strike the right balance between quality, value, and affordability.',
 	email: 'info@sweetmemorystore.com',
-	location: 'Phnom Penh, Cambodia',
+	location: 'Tuol Kork district',
 	// Shown on the contact page. Leave empty to hide.
 	hours: 'We answer email Monday to Friday, usually within one working day.',
 	currency: 'USD',

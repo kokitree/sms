@@ -13,7 +13,7 @@ const d = product.data;
 const H = headingLevel;
 ---
 <article class:list={['card', { 'is-soldout': d.soldOut }]}>
-	<a class="hit" href={url(`/products/${product.id}/`)}>
+	<a class="hit" href={url(`/product/${product.id}/`)}>
 		<span class="well">
 			<img src={url(d.image)} alt={d.imageAlt ?? ''} width="1000" height="1000" loading={eager ? 'eager' : 'lazy'} decoding="async" />
 			{d.badge && !d.soldOut && <span class="tag badge">{d.badge}</span>}
