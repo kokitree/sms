@@ -1,4 +1,0 @@
-2026-12-30T05:46:08+00:00 INFO Automatic database update triggered.
-2026-12-30T05:46:08+00:00 INFO Scheduling database updates (from 11.4.1)...
-2026-12-30T05:46:08+00:00 INFO   [11.4.2] Scheduled 'wc_update_1142_delete_api_keys_for_deleted_users'.
-2026-12-30T05:46:08+00:00 INFO Database updates scheduled.
